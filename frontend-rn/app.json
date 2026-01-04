@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "fullstack-project",
+    "slug": "fullstack-project",
+    "scheme": "fullstack-notes",  
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
